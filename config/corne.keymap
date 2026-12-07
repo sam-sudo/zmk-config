@@ -9,6 +9,19 @@
 #include <dt-bindings/zmk/bt.h>
 
 / {
+        combos {
+                compatible = "zmk,combos";
+
+                // Physical Q+W+E+R positions, available on every layer.
+                // Kept outside the Studio keymap so remapping cannot remove it.
+                combo_studio_unlock {
+                        timeout-ms = <100>;
+                        require-prior-idle-ms = <250>;
+                        key-positions = <1 2 3 4>;
+                        bindings = <&studio_unlock>;
+                };
+        };
+
         keymap {
                 compatible = "zmk,keymap";
 
